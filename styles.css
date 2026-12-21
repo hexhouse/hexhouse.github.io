@@ -203,3 +203,71 @@ li {
   font-weight: normal;
   margin: 24px 0 6px 0;
 }
+
+.divider-spaced {
+  margin-top: 55px;
+}
+
+.give-heading {
+  font-size: 1.5em;
+  margin: 55px 0 14px 0;
+}
+
+.give-heading + .credits {
+  margin-top: 6px;
+  font-size: 1.35em;
+  max-width: 480px;
+}
+
+.give-heading + .credits a {
+  font-size: 0.95em;
+}
+
+.page-end {
+  margin-bottom: 140px;
+}
+
+@media (max-width: 600px) {
+  .give-heading + .credits {
+    font-size: 1.1em;
+  }
+}
+
+.support-button {
+  font-family: 'Monor Bold', 'Courier New', Courier, monospace;
+  font-size: 1.7em;
+  text-decoration: none;
+  color: var(--white);
+  background-color: var(--black);
+  border: 1px dashed var(--gray);
+  padding: 14px 34px;
+  margin: 28px 0 20px 0;
+}
+
+.support-button:hover {
+  color: var(--white);
+  background-color: var(--black);
+  text-decoration: underline;
+}
+
+.finances-link {
+  text-decoration: none;
+  padding-bottom: 5px;
+  background-image: linear-gradient(90deg, currentColor 58%, transparent 58%);
+  background-size: 12px 2px;
+  background-repeat: repeat-x;
+  background-position: 0 100%;
+  animation: dash-scroll 1s linear infinite;
+}
+
+@keyframes dash-scroll {
+  to {
+    background-position: 12px 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .finances-link {
+    animation: none;
+  }
+}
